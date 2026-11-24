@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <title>Maria R.L.E | Design Portfolio Gallery</title>
+
+        <!-- Keep this stuff. It makes the site responsive and makes w3.css work. -->
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <link rel="stylesheet" href="https://www.w3schools.com/w3css/4/w3.css">
+        <link rel="stylesheet" href="css/style.css">
+       
+        <!-- Keep this too. This template uses Font Awesome icons, and this makes them work.  -->
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+
+        <!-- The example uses the Roboto google font. If you are using a different font, swap out this link
+        for the link to your fonts. -->
+        <link rel='stylesheet' href='https://fonts.googleapis.com/css?family=Rubik'>
+        
+        <style>
+  /* Trigger Thumbnail */
+  .thumb {
+    width: 250px;
+    border-radius: 0;
+    cursor: pointer;
+    transition: opacity 0.2s;
+  }
+  .thumb:hover { opacity: 0.8; }
+
+  /* Modal Box */
+  dialog {
+    border: none;
+    border-radius: 0;
+    padding: 20px;
+    max-width: 900px;
+    width: 90vw;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+    font-family: sans-serif;
+  }
+
+  /* Darkened Background Overlay */
+  dialog::backdrop {
+    background: rgba(0, 0, 0, 0.8);
+  }
+
+  dialog img {
+    width: 100%;
+    height: auto;
+    border-radius: 0;
+  }
+
+  dialog img + img {
+    margin-left: 20px;
+  }
+
+  .close-btn {
+    float: right;
+    background: none;
+    border: none;
+    font-size: 24px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-bottom: 10px;
+  }
+</style>
+
+    </head>
+    <body>
+            <header class="w3-container w3-red" align="center"> 
+                <h1> Maria R.L.E | Design Portfolio</h1>
+                <h2> Rendering Layouts & Elements</h2>
+                <div class="w3-bar w3-inline w3-center" align="center">
+                    <nav class="w3-bar w3-inline">
+                    <ul>
+                        <li class="w3-bar-item w3-hover-opacity"><a href="index.html">Home</a> </li>
+                        <li class="w3-bar-item w3-hover-opacity"><a href="gallery.html">Gallery</a> </li>
+                        <li class="w3-bar-item w3-hover-opacity"><a href="resume.html">About Me</a> </li>
+                        <li class="w3-bar-item w3-hover-opacity"><a href="contact.html">Contact</a> </li>
+                    </ul>
+                </nav>
+                </div>
+            </header>
+
+            <div class="w3-container">
+                <h1>Gallery</h1>
+                <h2>Culture Comfort Posters</h2>
+            </div>
+            
+        
+
+            <section class="w3-row-padding row-color-1">
+                <article class="w3-col s12 m4 l4">
+                    <h4>Marshmellow Treat</h4>
+                    <p><img src="Assets/Bonbon300dpi.PNG" style="width: 150px; height: 231px;" alt="BonBonPosterDesign" class="thumb" onclick="document.getElementById('modal1').showModal()"> </p>
+                    <dialog id="modal1">
+                        <button class="close-btn" onclick="document.getElementById('modal1').close()">&times;</button>
+                        <img src="Assets/Bonbon300dpi.PNG" style="width: 260px; height: 400px;" alt="Bonbon full view">
+                        <img src="Assets/BobbonSketch300DPI.png" style="width: 260px; height: 400px;" alt="Bonbon full view">
+                        <h3>Marshmellow Treat</h3>
+                        <p>This was the first poster I created to start off the series, a reference to the popular mexican treat, Sponch.</p>
+                    </dialog>
+                 </article>      
+
+                <article class="w3-col s12 m4 l4">
+                    <h4>Elote Ad</h4>
+                    <p><img src="Assets/Elote300dpi.PNG" style="width: 150px; height: 231px;" alt="EloteAdPoster" class="thumb" onclick="document.getElementById('modal2').showModal()"> </p>
+                    <dialog id="modal2">
+                        <button class="close-btn" onclick="document.getElementById('modal2').close()">&times;</button>
+                        <img src="Assets/Elote300dpi.PNG" style="width: 260px; height: 400px;" alt="Elote full view">
+                        <img src="Assets/EloteSketch300DPI.png" style="width: 260px; height: 400px;" alt="Elote full view">
+                        <h3>Elote Ad</h3>
+                        <p>I gave an advertisment poster style to this design as its a popular treat mostly sold in a shopping cart with no pictures.</p>
+                    </dialog>
+                </article>
+              
+                <article class="w3-col s12 m4 l4">
+                    <h4>Mango Dessert</h4>
+                    <p><img src="Assets/Cup300dpi.PNG" style="width: 150px; height: 231px;" alt="CupPoster" class="thumb" onclick="document.getElementById('modal3').showModal()"> </p>
+                    <dialog id="modal3">
+                        <button class="close-btn" onclick="document.getElementById('modal3').close()">&times;</button>
+                        <img src="Assets/Cup300dpi.PNG" style="width: 260px; height: 400px;" alt="Cup full view">
+                        <img src="Assets/CupSketch300DPI.png" style="width: 260px; height: 400px;" alt="Cup full view">
+                        <h3>Mango Dessert</h3>
+                        <p> After noticing mango based treats werent too common to find in New York this specific style, I wanted to find a way to bring attention to it.</p>
+                    </dialog>
+                </article>
+            </section>
+
+
+            <section class="w3-row-padding row-color-1">  
+                    <article class="w3-col s12 m4 l4">
+                    <h4>Chicharron</h4>
+                    <p><img src="Assets/Chi300dpi.PNG" style="width: 150px; height: 231px;" alt="ChicharronPoster" class="thumb" onclick="document.getElementById('modal4').showModal()"> </p>
+                    <dialog id="modal4">
+                        <button class="close-btn" onclick="document.getElementById('modal4').close()">&times;</button>
+                        <img src="Assets/Chi300dpi.PNG" style="width: 260px; height: 400px;" alt="Chicharron full view">
+                        <img src="Assets/ChiSketch300DPI.png" style="width: 260px; height: 400px;" alt="Chicharron sketch view">
+                        <h3>Chicharron</h3>
+                        <p>Another popular treat thats found in carts, I wanted to cover other items in them for a possible design for sellers.</p>
+                    </dialog>
+                </article>
+
+                <article class="w3-col s12 m4 l4">
+                    <h4>Candy Icon</h4>
+                    <p><img src="Assets/Pelon300dpi.PNG" style="width: 150px; height: 231px;" alt="PelonCandyPoster" class="thumb" onclick="document.getElementById('modal5').showModal()"> </p>
+                    <dialog id="modal5">
+                        <button class="close-btn" onclick="document.getElementById('modal5').close()">&times;</button>
+                        <img src="Assets/Pelon300dpi.PNG" style="width: 260px; height: 400px;" alt="PelonCandy full view">
+                        <img src="Assets/PelonSketch300DPI.png" style="width: 260px; height: 400px;" alt="PelonCandy sketch view">
+                        <h3>Candy Icon</h3>
+                        <p>I created this poster design featuring a popular mexican Pelon Pelo Rico, I visualized this poster where other candies would be present.</p>
+                    </dialog>
+                </article>
+
+                 <article class="w3-col s12 m4 l4">
+                    <h4>Cola Poster</h4>
+                    <p><img src="Assets/Cola300dpi.png" style="width: 150px; height: 231px;" alt="ColaPoster" class="thumb" onclick="document.getElementById('modal6').showModal()"> </p>
+                    <dialog id="modal6">
+                        <button class="close-btn" onclick="document.getElementById('modal6').close()">&times;</button>
+                        <img src="Assets/Cola300dpi.png" style="width: 260px; height: 400px;" alt="Cola full view">
+                        <img src="Assets/ColaSketch300DPI.png" style="width: 260px; height: 400px;" alt="Cola sketch view">
+                        <h3>Cola Poster</h3>
+                        <p>Knowing what sodas were popular amongst the mexican community, I wanted to create a design that resembled murals, mainly elements with less type.</p>
+                    </dialog>
+                 </article>
+            </section>
+
+            <div class="w3-container">
+                <h2>Concept Designs</h2>
+            </div>
+
+            <section class="w3-row-padding row-color-1">  
+                    <article class="w3-col s12 m4 l4">
+                    <h4>Pantone COTY Concept</h4>
+                    <p><img src="Assets/PANTONEF300dpi.png" style="width: 300px; height: 231px;" alt="Pantone COTY Concept" class="thumb" onclick="document.getElementById('modal7').showModal()"> </p>
+                    <dialog id="modal7">
+                        <button class="close-btn" onclick="document.getElementById('modal7').close()">&times;</button>
+                        <img src="Assets/PANTONEF300dpi.png" style="width: 500px; height: 400px;" alt="Pantone COTY Concept full view">
+                        <img src="Assets/PANTONEB300dpi.png" style="width: 500px; height: 400px;" alt="Chicharron full view">
+                        <h3>Pantone COTY Concept</h3>
+                        <p> I sketched out the drawing of the egg digitally on a drawing app and completed it on illustrator to
+                        have a complete and clear design, and used Photoshop to make merch designs, instead of using the
+                        full illustration for all of them i used just the egg since in the illustration it was clearly the main
+                        focus and then used different shades of yellow to match up with the color used for the project. I did
+                        research on the history and psychology of the color and layed out all the information and came up
+                        with this final design.</p>
+                    </dialog>
+                </article>
+
+                <article class="w3-col s12 m4 l4">
+                    <h4>Cookbook Recipe Page</h4>
+                    <p><img src="Assets/Cookbook300DPI.png" style="width: 300px; height: 230px;" alt="Cookbook" class="thumb" onclick="document.getElementById('modal8').showModal()"> </p>
+                    <dialog id="modal8">
+                        <button class="close-btn" onclick="document.getElementById('modal8').close()">&times;</button>
+                        <img src="Assets/Cookbook300DPI.png" style="width: 500px; height: 400px;" alt="Cookbook full view">
+                        <h3>Cookbook Recipe Page</h3>
+                        <p>Given an assignment to show a recipe from my culture, I believed illustrations would make a wholesome design, I used information from my family to know how to properly explain the steps.</p>
+                    </dialog>
+                 </article>
+                 
+                 <article class="w3-col s12 m4 l4">
+                    <h4>Tertura Font Poster</h4>
+                    <p><img src="Assets/TerturaFont300DPI.png" style="width: 150px; height: 231px;" alt="Font Poster" class="thumb" onclick="document.getElementById('modal9').showModal()"> </p>
+                    <dialog id="modal9">
+                        <button class="close-btn" onclick="document.getElementById('modal9').close()">&times;</button>
+                        <img src="Assets/TerturaFont300DPI.png" style="width: 260px; height: 400px;" alt="Font Poster full view">
+                        <h3>Tertura Font Poster</h3>
+                        <p>I thought the font had a royal and vintage look to it and I
+                        wanted the poster to look like a banner or a letter. I added the letters to show how each one looks
+                        with the font, and some text on the history of the font. I believe the colors were a difficult part, just
+                        plain white or black felt off and I was already set with using the color/design for the background
+                        so I had to make sure the text color would work, instead of plain white I gave it a cream color, it fit
+                        more with the vintage look I was going for and I ended up with this as the final design </p>
+                    </dialog>
+                 </article>
+            </section>
+                
+
+            <footer>
+                <p>&copy; Copyright 2026</p>
+            </footer>
+        </div>
+	</body>
+</html>
