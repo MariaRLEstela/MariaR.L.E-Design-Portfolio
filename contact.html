@@ -51,20 +51,20 @@
 
             <section class="w3-container ">
                 <p>Your email address</p>  
-                <input type="email" name="email" required>
+                <input class="w3-input w3-border" type="email" name="email" required>
             </section>
 
             <section class="w3-container ">
                 <p>Message</p>  
-                <textarea name="message" required></textarea>
+                <textarea class="w3-input w3-border" name="message" rows="5" required></textarea>
             </section>
 
-            <section class="w3-container ">
-                <p></p>  
-                <button type="submit">Submit</button>
+            <section class="w3-container "> 
+                <button class="w3-button w3-black w3-margin-top" type="submit">Send</button>
             </section>
         </form>
         </main>
+        
         <script>
             const form = document.getElementById('form');
 const submitBtn = form.querySelector('button[type="submit"]');
@@ -104,7 +104,7 @@ form.addEventListener('submit', async (e) => {
 });
         </script>
         
-            <footer class="w3-container w3-red w3-center w3-margin-top">
+            <footer class="w3-container w3-red w3-center">
             <p>Find me on social media!</p>
             <i class="fa fa-instagram w3-hover-opacity"></i>
             <i class="fa fa-twitter w3-hover-opacity"></i>
