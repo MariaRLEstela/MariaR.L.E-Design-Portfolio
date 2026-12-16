@@ -97,3 +97,9 @@ label.fcf-label {display: inline-block; margin-bottom: 0.5rem;}
 .fcf-btn-block+.fcf-btn-block {margin-top: 0.5rem;}
 
 input[type="submit"].fcf-btn-block, input[type="reset"].fcf-btn-block, input[type="button"].fcf-btn-block {width: 100%;}
+
+form {
+  width: 100%;
+  max-width: 800px;
+  margin: 0 auto;
+}
