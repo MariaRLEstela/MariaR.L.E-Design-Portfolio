@@ -31,6 +31,10 @@ html,body,p {font-family: "kanit", sans-serif}
     transition: opacity 0.2s;}
   .thumb:hover { opacity: 0.8; }
 
+main {
+  flex: 1;
+}
+
 
   /* Modal box code */
   dialog {
